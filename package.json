@@ -1,0 +1,38 @@
+{
+  "name": "@amlhubs/rdf",
+  "version": "0.0.1",
+  "description": "RDF 1.1 Concepts (W3C Rec 2014-02-25) — extensible base classes and interfaces for the Resource Description Framework abstract syntax: RDF graph, RDF triple, IRI, Literal, BlankNode, Datatype, Plain Literal, Language-tagged String, RDF Dataset, Named Graph, RDF Term. Foundation of the Semantic Web stack; consumed downstream by RDFS, OWL, and SKOS.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amlhubs/rdf.git",
+    "directory": "."
+  },
+  "keywords": [
+    "metamodel",
+    "rdf",
+    "rdf-1-1",
+    "w3c",
+    "semantic-web",
+    "linked-data",
+    "aml",
+    "agenihub"
+  ],
+  "license": "UNLICENSED"
+}
